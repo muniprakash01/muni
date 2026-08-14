@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #090b10;
+    color: white;
+}
+
+header {
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 7%;
+    border-bottom: 1px solid #292d35;
+}
+
+header h1 {
+    color: #e7a83b;
+    font-size: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.hero {
+    min-height: 600px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 70px 7%;
+    background: radial-gradient(circle, #252b36, #090b10);
+}
+
+.hero h2 {
+    font-size: 70px;
+    line-height: 1;
+    margin: 20px 0;
+}
+
+.hero h2 span {
+    color: #e7a83b;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.button {
+    background: #e7a83b;
+    color: black;
+    padding: 14px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.car {
+    text-align: center;
+    font-size: 160px;
+}
+
+section {
+    padding: 80px 7%;
+}
+
+section > h2 {
+    font-size: 45px;
+    margin-bottom: 40px;
+}
+
+.cars {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #11151d;
+    border: 1px solid #292e38;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.car-icon {
+    font-size: 90px;
+    text-align: center;
+    padding: 30px;
+}
+
+.card h3 {
+    margin: 12px 0;
+}
+
+.card p {
+    color: #999;
+}
+
+button {
+    background: #e7a83b;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.services {
+    background: #10131a;
+}
+
+.contact {
+    margin: 60px 7%;
+    background: #e7a83b;
+    color: black;
+    border-radius: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #292d35;
+}
+
+@media(max-width: 800px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 50px;
+    }
+
+    .cars {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        display: none;
+    }
+}
